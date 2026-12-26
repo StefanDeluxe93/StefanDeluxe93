@@ -4,7 +4,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/StefanDeluxe93?logo=GitHub&style=for-the-badge&color=2ea44f)](https://github.com/StefanDeluxe93) &nbsp; [![GitHub Stars](https://img.shields.io/github/stars/StefanDeluxe93?logo=github&style=for-the-badge&color=yellow)](https://github.com/StefanDeluxe93) &nbsp; [![YouTube](https://img.shields.io/badge/YouTube-%40StefanDeluxe93-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@StefanDeluxe93)
 
-# 👋 im Stefan! (aka. ArgMods)
+# 👋 Hey, I'm Stefan! (aka. ArgMods)
 
 I'm **StefanDeluxe93** (also known as **ArgMods** / **ArngMods93**), a developer working on rhythm game engine forks, Android ports, and modding utilities built with **Haxe**, **OpenFL**, and **Lime**. I focus on mobile compatibility, custom scripting, and open-source tools for the community.
 
