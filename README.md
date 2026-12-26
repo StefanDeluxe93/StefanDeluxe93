@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=D3CCD9&height=200&section=header&text=StefanDeluxe93&fontSize=70&animation=fadeIn" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=D9CBDA&height=200&section=header&text=StefanDeluxe93&fontSize=70&animation=fadeIn" alt="Header" />
 </p>
 
-[![GitHub followers](https://img.shields.io/github/followers/StefanDeluxe93?logo=GitHub&style=for-the-badge&color=2ea44f)](https://github.com/StefanDeluxe93) &nbsp; [![GitHub Stars](https://img.shields.io/github/stars/StefanDeluxe93?logo=github&style=for-the-badge&color=yellow)](https://github.com/StefanDeluxe93) &nbsp; [![YouTube](https://img.shields.io/badge/YouTube-%40StefanDeluxe93-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@StefanDeluxe93)
+[![GitHub followers](https://img.shields.io/github/followers/StefanDeluxe93?logo=GitHub&style=for-the-badge&color=2ea44f)](https://github.com/StefanDeluxe93?tab=followers) &nbsp; [![GitHub Stars](https://img.shields.io/github/stars/StefanDeluxe93?logo=github&style=for-the-badge&color=yellow)](https://github.com/StefanDeluxe93?tab=repositories) &nbsp; [![YouTube](https://img.shields.io/badge/YouTube-%40StefanDeluxe93-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@StefanDeluxe93)
 
 # 👋 Hey, I'm Stefan!
 
@@ -37,7 +37,13 @@ I'm **StefanDeluxe93**, a developer—and occasional vibecoder—working on rhyt
 ## 📊 Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/StefanDeluxe93/StefanDeluxe93/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StefanDeluxe93/StefanDeluxe93/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StefanDeluxe93/StefanDeluxe93/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/StefanDeluxe93/StefanDeluxe93/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake" />
+  </picture>
 </p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=StefanDeluxe93&theme=radical)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=StefanDeluxe93&theme=dark&hide_border=true&ring=D3CCD9&fire=D9CBDA9&currStreakLabel=D3CCD9" alt="GitHub Streak" />
+</p>
